@@ -1,0 +1,15 @@
+# signing material: never commit
+keys/
+*.jks
+*.keystore
+pass.txt
+
+# build output
+build/
+*.apk
+*.apk.idsig
+*.aab
+
+# working notes and local scratch
+NOTES.md
+*.log
